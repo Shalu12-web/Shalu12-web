@@ -32,3 +32,8 @@ Thanks for visiting my profile! 😊
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shalu12-web&show_icons=true&theme=tokyonight)
 
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shalu12-web&layout=compact&theme=tokyonight)
+
+
