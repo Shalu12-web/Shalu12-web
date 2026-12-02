@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hii, I'm Shalu! 👋
 
-<!--
-**Shalu12-web/Shalu12-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA 2nd Year Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 🌱 Currently learning Python, Java and HTML.
+- 📚 Learning Data Structures & Algorithms.
+- 🚀 Exploring Web Development and Software Development.
+- 🎯 Interested in building real-world projects.
+- ✨ Always ready to learn new things.
+
+## 🛠️ My Skills
+- Python
+- Java
+- HTML
+- Data Structures & Algorithms
+
+## 🎯 My Goals
+- Improve my programming skills.
+- Build practical projects.
+- Explore opportunities in the IT industry.
+
+## 🤝 Connect With Me
+- LinkedIn: Add your LinkedIn profile link
+- Instagram: shalu__2006_
+
+Thanks for visiting my profile! 😊
