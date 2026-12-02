@@ -27,3 +27,8 @@
 - Instagram: shalu__2006_
 
 Thanks for visiting my profile! 😊
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shalu12-web&show_icons=true&theme=tokyonight)
+
