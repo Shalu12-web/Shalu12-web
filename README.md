@@ -37,3 +37,20 @@ Thanks for visiting my profile! 😊
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shalu12-web&layout=compact&theme=tokyonight)
 
 
+## 🌱 Currently Learning
+
+- Python Programming
+- Java
+- HTML & CSS
+- Data Structures & Algorithms
+- Web Development
+
+## 🎯 2027 Goals
+
+- Build real-world projects
+- Improve coding skills
+- Practice problem solving
+- Learn new technologies
+
+
+
